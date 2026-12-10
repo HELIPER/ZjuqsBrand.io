@@ -1,0 +1,10 @@
+.edge-profile/
+.edge-*/
+.download-test/
+test-*.png
+final-*.png
+glass-*.png
+qingsu-*.png
+__pycache__/
+.DS_Store
+Thumbs.db

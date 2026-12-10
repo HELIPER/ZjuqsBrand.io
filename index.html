@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0d0c">
+  <meta name="description" id="meta-description" content="浙江大学青素品牌运营部：摄影、推文、海报与内建。记录青素品牌的视觉、内容与共同现场。">
+  <meta property="og:title" content="浙大青素品牌运营部">
+  <meta property="og:description" content="让品牌被看见，也被认真记住。">
+  <meta property="og:image" content="assets/brand/hero.webp">
+  <title>浙大青素品牌运营部 · 让品牌被看见，也被记住</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="page-grain" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="bar">
+      <a class="brand" href="#top" aria-label="浙大青素品牌运营部首页">
+        <svg class="brand-mark" viewBox="0 0 30 26" aria-hidden="true">
+          <path fill="currentColor" fill-rule="evenodd" d="M3.2 19.6C.4 15.8 1.3 8.6 6.6 4.7 11.3 1.2 18.9.9 23.9 4.1c4.7 3 6.3 9 3.6 13.9-2.9 5.3-9.4 7.7-15.4 7-3.8-.4-6.9-2.4-8.9-5.4ZM9.5 17.2l4.3-6.4 2.6 3.6 1.7-2.2 3.4 5z"/>
+        </svg>
+        <span class="brand-type"><strong>QSPINGPAI</strong><em>浙大青素品牌运营部</em></span>
+      </a>
+
+      <nav class="desktop-nav" id="desktop-nav" aria-label="主导航">
+        <a href="#top" class="nav-link is-current">首页</a>
+        <a href="#requirements" class="nav-link">日常要求</a>
+        <a href="#calendar" class="nav-link">工作日历</a>
+        <a href="#materials" class="nav-link">素材精选</a>
+        <a href="#inspiration" class="nav-link">灵感库</a>
+        <a href="#brand" class="nav-link">品牌年鉴</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="edit-toggle" id="edit-toggle" type="button" aria-pressed="false" aria-label="编辑内容">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11.6 2.1a1.9 1.9 0 0 1 2.7 2.7l-7.4 7.4-3.6.9.9-3.6 7.4-7.4Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="m10.3 3.4 2.7 2.7" fill="none" stroke="currentColor" stroke-width="1.3"/></svg>
+          <span>编辑内容</span>
+        </button>
+        <button class="menu-btn" id="menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <nav aria-label="移动端导航">
+        <a href="#top" class="mobile-link"><span>首页</span><small>HOME</small></a>
+        <a href="#requirements" class="mobile-link"><span>日常要求</span><small>PRACTICE</small></a>
+        <a href="#calendar" class="mobile-link"><span>工作日历</span><small>CALENDAR</small></a>
+        <a href="#materials" class="mobile-link"><span>素材精选</span><small>ARCHIVE</small></a>
+        <a href="#inspiration" class="mobile-link"><span>灵感库</span><small>NOTES</small></a>
+        <a href="#brand" class="mobile-link"><span>品牌年鉴</span><small>BRAND</small></a>
+      </nav>
+      <div class="mobile-menu-foot">
+        <span>浙大青素品牌运营部</span>
+        <a href="mailto:qingsu@zju.edu.cn">qingsu@zju.edu.cn</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="edit-bar" id="edit-bar" hidden>
+    <div class="edit-bar-status">
+      <span class="live-dot" aria-hidden="true"></span>
+      <span>编辑模式 · 修改自动保存在此浏览器</span>
+    </div>
+    <div class="edit-bar-actions">
+      <button type="button" class="mini-btn" data-edit-action="export">导出 content.js</button>
+      <button type="button" class="mini-btn" data-edit-action="import">导入</button>
+      <button type="button" class="mini-btn" data-edit-action="reset">恢复仓库版本</button>
+      <button type="button" class="mini-btn mini-btn--solid" data-edit-action="exit">完成</button>
+    </div>
+    <input type="file" id="import-file" accept=".js,.json,application/json,text/javascript" hidden>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top" aria-label="浙大青素品牌运营部">
+      <div class="hero-bg" id="hero-bg" role="img" aria-label="冰川河流穿过火山谷地，流向远处的雪山"></div>
+      <div class="hero-content container">
+        <div class="hero-copy">
+          <p class="eyebrow hero-kicker" data-meta="heroKicker">ZJU QINGSU / BRAND OPERATIONS</p>
+          <h1 class="hero-title" id="hero-title">
+            <span>让品牌被看见，</span>
+            <span>也被认真记住。</span>
+          </h1>
+          <p class="hero-intro" id="hero-intro">浙江大学青素品牌运营部，负责青素品牌的视觉、内容、传播与内部协作。我们用摄影记录现场，用文字校准语气，用设计压缩观点，让品牌在每一次出现里保持一致，也保持新鲜。</p>
+          <div class="hero-actions">
+            <a class="btn btn--accent" href="#requirements">
+              <span>看部门现场</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#materials">翻阅素材</a>
+          </div>
+          <div class="hero-location">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span id="hero-location">ZHEJIANG UNIVERSITY · HANGZHOU</span>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <div class="deck-wrap">
+            <div class="deck" id="dept-deck" aria-roledescription="轮播" aria-label="部门照片展示">
+              <!-- department cards are rendered by js/app.js -->
+            </div>
+            <div class="deck-topline" aria-hidden="true">
+              <span>FIELD / DEPT.</span>
+              <span>2026</span>
+            </div>
+            <div class="deck-controls">
+              <div class="deck-progress" id="deck-progress" aria-hidden="true"></div>
+              <div class="deck-buttons">
+                <button type="button" class="round-btn" id="deck-prev" aria-label="上一个部门">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3m4-4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <span class="deck-count"><b id="deck-index">01</b><i>/</i><span id="deck-total">04</span></span>
+                <button type="button" class="round-btn" id="deck-next" aria-label="下一个部门">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="deck-note">
+            <span class="deck-note-line" aria-hidden="true"></span>
+            <p><span id="deck-name">摄影</span> <em id="deck-en">PHOTOGRAPHY</em><br><span id="deck-tagline">先看见，再记录。</span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-foot container">
+        <div class="hero-stats" id="hero-stats" aria-label="部门数据"></div>
+        <div class="scroll-cue" aria-hidden="true"><span>(</span><span>向下滚动</span><span>)</span></div>
+        <p class="hero-edition" aria-hidden="true">EDITION 06 / 2026</p>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>摄影</span><i>✳</i><span>推文</span><i>✳</i><span>海报</span><i>✳</i><span>内建</span><i>✳</i><span>内容即现场</span><i>✳</i>
+        <span>摄影</span><i>✳</i><span>推文</span><i>✳</i><span>海报</span><i>✳</i><span>内建</span><i>✳</i><span>内容即现场</span><i>✳</i>
+      </div>
+    </div>
+
+    <section class="section section--light" id="requirements" aria-labelledby="requirements-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index">
+            <span data-section-kicker="requirements">01 / DAILY PRACTICE</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <div class="section-heading">
+            <h2 id="requirements-title" data-section-title="requirements">日常工作要求</h2>
+            <p data-section-lead="requirements">四个部门，四种看世界的方式。规则不是限制，而是让创作稳定发生的脚手架。</p>
+          </div>
+          <div class="section-tools">
+            <button class="add-btn" type="button" data-add="department">＋ 新增部门</button>
+            <span class="section-count" id="dept-count">04 DEPT.</span>
+          </div>
+        </div>
+
+        <div class="dept-layout">
+          <div class="dept-tabs" id="dept-tabs" role="tablist" aria-label="部门"></div>
+          <div class="dept-panel-wrap">
+            <div class="dept-panel" id="dept-panel" role="tabpanel" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark calendar-section" id="calendar" aria-labelledby="calendar-title">
+      <div class="container">
+        <div class="section-head section-head--dark">
+          <div class="section-index">
+            <span data-section-kicker="calendar">02 / WORKING CALENDAR</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <div class="section-heading">
+            <h2 id="calendar-title" data-section-title="calendar">工作日历</h2>
+            <p data-section-lead="calendar">把拍摄、发布、评审与内建放在同一张图上。点击日期查看当天安排，编辑模式下可直接增删。</p>
+          </div>
+          <div class="section-tools">
+            <button class="add-btn add-btn--dark" type="button" data-add="event">＋ 新增安排</button>
+            <span class="section-count" id="event-count">00 EVENTS</span>
+          </div>
+        </div>
+
+        <div class="calendar-shell">
+          <div class="calendar-main">
+            <div class="cal-toolbar">
+              <div class="cal-month-wrap">
+                <span class="cal-eyebrow">FIELD SCHEDULE</span>
+                <h3 id="cal-month">2026 年 12 月</h3>
+              </div>
+              <div class="cal-nav">
+                <button type="button" class="cal-arrow" id="cal-prev" aria-label="上个月">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <button type="button" class="cal-today" id="cal-today">今天</button>
+                <button type="button" class="cal-arrow" id="cal-next" aria-label="下个月">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="cal-legend" id="cal-legend" aria-label="部门筛选"></div>
+            <div class="cal-weekdays" aria-hidden="true">
+              <span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span>
+            </div>
+            <div class="cal-grid" id="cal-grid" role="grid" aria-label="月历"></div>
+            <div class="cal-footnote">
+              <span><i class="status-dot status-dot--todo"></i>待办</span>
+              <span><i class="status-dot status-dot--doing"></i>进行中</span>
+              <span><i class="status-dot status-dot--done"></i>已完成</span>
+              <span class="cal-tip">点击日期查看 · 编辑模式下可直接添加</span>
+            </div>
+          </div>
+
+          <aside class="day-panel" aria-label="当日安排">
+            <div class="day-panel-head">
+              <div>
+                <span class="day-panel-eyebrow">DAY NOTES</span>
+                <h3 id="selected-date-label">12 月 10 日 · 周四</h3>
+              </div>
+              <span class="day-count" id="selected-count">2</span>
+            </div>
+            <div class="selected-events" id="selected-events"></div>
+            <button class="add-row" type="button" data-add="event">＋ 添加当天安排</button>
+            <div class="day-panel-quote">
+              <span>“</span>
+              <p>日历不是用来填满的，是用来决定什么值得发生。</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light materials-section" id="materials" aria-labelledby="materials-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index">
+            <span data-section-kicker="materials">03 / SELECTED WORK</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <div class="section-heading">
+            <h2 id="materials-title" data-section-title="materials">历年素材精选</h2>
+            <p data-section-lead="materials">海报、推文与物料。不是作品集的全部，而是我们愿意反复回看的那些片段。</p>
+          </div>
+          <div class="section-tools">
+            <button class="add-btn" type="button" data-add="material">＋ 新增素材</button>
+            <span class="section-count" id="material-count">12 PIECES</span>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-group" id="type-filters" role="group" aria-label="按类型筛选"></div>
+          <div class="filter-divider" aria-hidden="true"></div>
+          <div class="filter-group filter-group--years" id="year-filters" role="group" aria-label="按年份筛选"></div>
+        </div>
+        <div class="material-grid" id="material-grid"></div>
+        <div class="empty-state" id="materials-empty" hidden>
+          <span>∅</span>
+          <p>这个筛选下还没有素材。</p>
+          <button class="text-btn" type="button" data-reset-material-filter>清除筛选</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark inspiration-section" id="inspiration" aria-labelledby="inspiration-title">
+      <div class="container">
+        <div class="section-head section-head--dark">
+          <div class="section-index">
+            <span data-section-kicker="inspiration">04 / FIELD NOTES</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <div class="section-heading">
+            <h2 id="inspiration-title" data-section-title="inspiration">灵感收集</h2>
+            <p data-section-lead="inspiration">随手存下的画面、句子和颜色。灵感不是库存，是被重新连接的可能性。</p>
+          </div>
+          <div class="section-tools">
+            <button class="add-btn add-btn--dark" type="button" data-add="inspiration">＋ 收集灵感</button>
+            <span class="section-count" id="inspiration-count">06 NOTES</span>
+          </div>
+        </div>
+
+        <div class="inspiration-grid" id="inspiration-grid"></div>
+
+        <div class="inspiration-foot">
+          <p>灵感墙持续更新中。看到什么值得留下的，就把它放进来。</p>
+          <a href="#footer" class="text-link">提交一条灵感 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light brand-section" id="brand" aria-labelledby="brand-title">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-index">
+            <span data-section-kicker="brand">05 / BRAND ARCHIVE</span>
+            <span class="section-rule" aria-hidden="true"></span>
+          </div>
+          <div class="section-heading">
+            <h2 id="brand-title" data-section-title="brand">历年品牌介绍</h2>
+            <p data-section-lead="brand">每一年，我们都会为品牌重新写一次自我介绍。语气在变，观看的方式也在变。</p>
+          </div>
+          <div class="section-tools">
+            <button class="add-btn" type="button" data-add="brand">＋ 新增年份</button>
+            <span class="section-count" id="brand-count">04 YEARS</span>
+          </div>
+        </div>
+        <div class="brand-list" id="brand-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-copy">
+          <p class="eyebrow" id="footer-eyebrow">06 / BE PART OF QINGSU</p>
+          <h2 id="footer-title">让品牌，<br>成为共同语言。</h2>
+          <p class="footer-intro" id="footer-intro">如果你也关心品牌如何被看见、被理解、被记住，欢迎加入青素品牌运营部。</p>
+          <a class="footer-mail" id="footer-mail" href="mailto:qingsu@zju.edu.cn">qingsu@zju.edu.cn</a>
+        </div>
+        <div class="footer-side">
+          <div class="footer-mark" aria-hidden="true">
+            <svg viewBox="0 0 30 26"><path fill="currentColor" fill-rule="evenodd" d="M3.2 19.6C.4 15.8 1.3 8.6 6.6 4.7 11.3 1.2 18.9.9 23.9 4.1c4.7 3 6.3 9 3.6 13.9-2.9 5.3-9.4 7.7-15.4 7-3.8-.4-6.9-2.4-8.9-5.4ZM9.5 17.2l4.3-6.4 2.6 3.6 1.7-2.2 3.4 5z"/></svg>
+            <span>QINGSU<br>BRAND<br>OPS.</span>
+          </div>
+          <div class="footer-links" id="footer-links"></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span id="footer-note">浙大青素品牌运营部 · 品牌内容与协作档案</span>
+        <span>© <span id="footer-year">2026</span> QINGSU</span>
+        <button class="back-top" type="button" id="back-top">回到顶部 ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-shell">
+      <div class="lightbox-bar">
+        <div class="lightbox-meta">
+          <span id="lightbox-type">海报</span>
+          <span id="lightbox-year">2026</span>
+        </div>
+        <button class="lightbox-close" type="button" id="lightbox-close" aria-label="关闭预览">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8m0-8-8 8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="lightbox-body">
+        <button class="lightbox-arrow lightbox-arrow--prev" type="button" id="lightbox-prev" aria-label="上一件素材">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <figure>
+          <img id="lightbox-img" src="" alt="">
+          <figcaption>
+            <div>
+              <h3 id="lightbox-title">标题</h3>
+              <p id="lightbox-desc"></p>
+            </div>
+            <div class="lightbox-tags" id="lightbox-tags"></div>
+          </figcaption>
+        </figure>
+        <button class="lightbox-arrow lightbox-arrow--next" type="button" id="lightbox-next" aria-label="下一件素材">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <div class="lightbox-count" id="lightbox-count">01 / 12</div>
+    </div>
+  </dialog>
+
+  <dialog class="editor-dialog" id="editor-dialog" aria-labelledby="editor-dialog-title">
+    <form method="dialog" class="editor-form" id="editor-form" novalidate>
+      <div class="editor-dialog-head">
+        <div>
+          <span class="editor-dialog-kicker" id="editor-dialog-kicker">EDIT</span>
+          <h2 id="editor-dialog-title">编辑</h2>
+        </div>
+        <button class="dialog-close" type="button" data-close-dialog aria-label="关闭">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 4 8 8m0-8-8 8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="editor-fields" id="editor-fields"></div>
+      <div class="editor-dialog-foot">
+        <p class="form-hint">保存后会立即写入当前浏览器，记得导出 content.js 提交到 GitHub。</p>
+        <div>
+          <button class="btn btn--ghost btn--small" type="button" data-close-dialog>取消</button>
+          <button class="btn btn--dark btn--small" type="submit" id="editor-submit">保存</button>
+        </div>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="confirm-dialog" id="confirm-dialog" aria-labelledby="confirm-title">
+    <div class="confirm-shell">
+      <span class="confirm-kicker">PLEASE CONFIRM</span>
+      <h2 id="confirm-title">确认删除？</h2>
+      <p id="confirm-text">删除后无法撤销。你也可以先导出内容备份。</p>
+      <div class="confirm-actions">
+        <button class="btn btn--ghost btn--small" type="button" data-confirm-cancel>取消</button>
+        <button class="btn btn--danger btn--small" type="button" data-confirm-ok>删除</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">这个页面需要 JavaScript 才能展示部门轮播、日历和内容编辑功能。</div>
+  </noscript>
+
+  <script src="data/content.js"></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
