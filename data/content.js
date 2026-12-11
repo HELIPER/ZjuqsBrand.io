@@ -1915,7 +1915,7 @@ window.QINGSU_DATA = {
   "home": {
     "lead": "四个职能小组，五个内容入口。把青素的判断、现场与文件放进同一个可以被找到的地方。",
     "quickTitle": "从这里，进入青素的现场。",
-    "departmentTitle": "四个小组，\n一种观看方式。",
+    "departmentTitle": "四大部门分工协作",
     "departmentLead": "每个部门都有独立的档案页：往期文件、工作要求、成员联系方式与现场书页。",
     "visualTitle": "让画面先于语言发生。",
     "visualLead": "从青素的素材库里抽出 12 个画面，作为进入作品的另一种方式。",
