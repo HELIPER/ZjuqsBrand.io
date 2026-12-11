@@ -1,0 +1,522 @@
+@charset "UTF-8";
+
+/* ==========================================================================
+   QINGSU BRAND OPERATIONS — 03 / SHARED COMPONENTS
+   File archive rows, file preview dialog, small cards and empty states.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Archive file list
+   -------------------------------------------------------------------------- */
+
+.file-list {
+  display: grid;
+  border-top: 1px solid var(--line);
+}
+
+.file-row {
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1.3fr) minmax(150px, 0.7fr) auto;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+  transition: background 0.25s ease, padding 0.25s var(--ease);
+}
+
+.file-row:hover {
+  padding-inline: 10px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.file-row--light:hover {
+  background: rgba(10, 13, 12, 0.035);
+}
+
+.file-type {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--muted);
+  font-family: var(--font-brand);
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.file-type[data-format="PDF"] {
+  border-color: rgba(242, 106, 61, 0.28);
+  color: #ff9a78;
+}
+
+.file-type[data-format="DOCX"] {
+  border-color: rgba(122, 161, 255, 0.3);
+  color: #a9c0ff;
+}
+
+.file-type[data-format="XLSX"] {
+  border-color: rgba(143, 216, 207, 0.3);
+  color: var(--teal);
+}
+
+.file-type[data-format="PPTX"] {
+  border-color: rgba(232, 180, 99, 0.32);
+  color: #e8b463;
+}
+
+.file-copy h3 {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+}
+
+.file-copy p {
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 10.5px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.file-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  color: var(--muted);
+  font-family: var(--font-brand);
+  font-size: 8px;
+  letter-spacing: 0.07em;
+}
+
+.file-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.file-action {
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--soft);
+  font-size: 9.5px;
+  line-height: 1;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.file-action:hover {
+  background: var(--lime);
+  border-color: var(--lime);
+  color: var(--ink);
+}
+
+.file-action--download {
+  border-color: transparent;
+  color: var(--muted);
+}
+
+.file-action--download:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.file-list--light .file-row {
+  border-color: var(--ink-line-soft);
+}
+
+.file-list--light .file-copy p,
+.file-list--light .file-meta {
+  color: var(--ink-muted);
+}
+
+.file-list--light .file-action {
+  border-color: var(--ink-line);
+  color: var(--ink-soft);
+}
+
+.file-list--light .file-action:hover {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* --------------------------------------------------------------------------
+   File preview dialog
+   -------------------------------------------------------------------------- */
+
+.file-viewer {
+  width: min(1120px, calc(100vw - 28px));
+  max-height: calc(100svh - 28px);
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--glass-line);
+  border-radius: 18px;
+  background:
+    linear-gradient(145deg, rgba(23, 32, 26, 0.94), rgba(8, 13, 10, 0.92));
+  box-shadow:
+    0 40px 120px rgba(0, 0, 0, 0.75),
+    var(--glass-highlight);
+  backdrop-filter: blur(30px) saturate(150%);
+  -webkit-backdrop-filter: blur(30px) saturate(150%);
+  overflow: hidden;
+  color: var(--text);
+}
+
+.file-viewer[open] {
+  animation: dialogIn 0.35s var(--ease) both;
+}
+
+@keyframes dialogIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.985);
+    filter: blur(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+.file-viewer::backdrop {
+  background: rgba(3, 6, 5, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.file-viewer-shell {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100svh - 28px);
+}
+
+.file-viewer-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.file-viewer-kicker {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--lime);
+  font-family: var(--font-brand);
+  font-size: 7.5px;
+  letter-spacing: 0.15em;
+}
+
+.file-viewer-head h2 {
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+}
+
+.file-viewer-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 auto;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--soft);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.file-viewer-close:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text);
+}
+
+.file-viewer-close svg {
+  width: 14px;
+  height: 14px;
+}
+
+.file-viewer-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  min-height: 0;
+  flex: 1;
+}
+
+.file-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 240px;
+  padding: 18px;
+  overflow: auto;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.file-preview iframe {
+  width: 100%;
+  height: min(64svh, 700px);
+  border: 0;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.file-preview img {
+  max-width: 100%;
+  max-height: 64svh;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.file-preview video {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.file-fallback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 280px;
+  padding: 30px;
+  text-align: center;
+}
+
+.file-fallback-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 66px;
+  height: 66px;
+  border: 1px solid var(--glass-line);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.035);
+  color: var(--lime);
+  font-family: var(--font-brand);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+}
+
+.file-fallback h3 {
+  max-width: 420px;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.file-fallback p {
+  max-width: 380px;
+  color: var(--muted);
+  font-size: 10.5px;
+  line-height: 1.8;
+}
+
+.file-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 20px;
+  border-left: 1px solid var(--line);
+  overflow-y: auto;
+}
+
+.file-aside-block h3 {
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-family: var(--font-brand);
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.file-aside-block p {
+  color: var(--soft);
+  font-size: 11px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.file-aside-meta {
+  display: grid;
+  gap: 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.file-aside-meta div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--muted);
+  font-size: 9.5px;
+}
+
+.file-aside-meta strong {
+  color: var(--soft);
+  font-weight: 400;
+}
+
+.file-viewer-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 20px;
+  border-top: 1px solid var(--line);
+}
+
+.file-viewer-foot p {
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.file-viewer-actions {
+  display: flex;
+  gap: 7px;
+}
+
+/* --------------------------------------------------------------------------
+   Small card primitives
+   -------------------------------------------------------------------------- */
+
+.info-card {
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.035);
+  padding: 20px;
+}
+
+.info-card h3 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.info-card p {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 300;
+  line-height: 1.8;
+}
+
+.info-card--light {
+  border-color: var(--ink-line);
+  background: rgba(255, 255, 255, 0.32);
+}
+
+.info-card--light p {
+  color: var(--ink-muted);
+}
+
+.empty-state {
+  padding: 50px 20px;
+  border: 1px dashed var(--line);
+  border-radius: 14px;
+  color: var(--muted);
+  font-size: 11px;
+  text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive file components
+   -------------------------------------------------------------------------- */
+
+@media (max-width: 860px) {
+  .file-row {
+    grid-template-columns: 42px minmax(0, 1fr) auto;
+    gap: 12px;
+  }
+
+  .file-meta {
+    display: none;
+  }
+
+  .file-viewer-body {
+    grid-template-columns: 1fr;
+    overflow-y: auto;
+  }
+
+  .file-aside {
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+
+  .file-preview iframe {
+    height: 48svh;
+  }
+}
+
+@media (max-width: 600px) {
+  .file-row {
+    grid-template-columns: 38px minmax(0, 1fr);
+    gap: 10px;
+    padding: 13px 0;
+  }
+
+  .file-type {
+    width: 36px;
+    height: 36px;
+    font-size: 7px;
+  }
+
+  .file-copy h3 {
+    font-size: 14px;
+  }
+
+  .file-copy p {
+    font-size: 9.5px;
+  }
+
+  .file-actions {
+    grid-column: 2;
+    justify-content: flex-start;
+  }
+
+  .file-action {
+    height: 27px;
+    padding: 0 8px;
+    font-size: 8.5px;
+  }
+
+  .file-viewer-head {
+    padding: 13px 14px;
+  }
+
+  .file-viewer-head h2 {
+    font-size: 18px;
+  }
+
+  .file-preview {
+    padding: 10px;
+  }
+
+  .file-preview iframe {
+    height: 42svh;
+  }
+
+  .file-viewer-foot {
+    padding: 10px 14px;
+  }
+}

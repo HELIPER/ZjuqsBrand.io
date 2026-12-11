@@ -1,0 +1,121 @@
+@charset "UTF-8";
+
+/* ==========================================================================
+   QINGSU — PAGE MOTION
+   Full-screen curtain page transitions + line-by-line heading reveals.
+   Kept independent of page content so every HTML page shares the same motion.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Page transition curtain
+   -------------------------------------------------------------------------- */
+
+.page-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  pointer-events: none;
+  visibility: hidden;
+  overflow: hidden;
+}
+
+.page-transition.is-visible {
+  visibility: visible;
+  pointer-events: all;
+}
+
+.page-transition__panel {
+  position: relative;
+  height: 100%;
+  background: var(--ink-2);
+  transform: translateY(105%);
+  transition: transform 760ms cubic-bezier(0.76, 0, 0.24, 1);
+  will-change: transform;
+}
+
+.page-transition__panel:nth-child(2) {
+  background: var(--lime);
+  transition-delay: 55ms;
+}
+
+.page-transition__panel:nth-child(3) {
+  background: var(--ink);
+  transition-delay: 110ms;
+}
+
+.page-transition.is-cover .page-transition__panel {
+  transform: translateY(0);
+}
+
+.page-transition.is-exit .page-transition__panel {
+  transform: translateY(-105%);
+}
+
+.page-transition__mark {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 2;
+  color: var(--ink);
+  font-family: var(--font-brand);
+  font-size: 9px;
+  letter-spacing: 0.24em;
+  opacity: 0;
+  transform: translate(-50%, -50%);
+  transition: opacity 180ms ease;
+}
+
+.page-transition.is-cover .page-transition__mark {
+  opacity: 1;
+}
+
+/* --------------------------------------------------------------------------
+   Line reveal
+   The JS wraps each visual line in a mask; the inner line slides up from
+   behind the mask. Headings remain in the normal flow.
+   -------------------------------------------------------------------------- */
+
+.line-reveal .line-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.line-reveal .line-inner {
+  display: block;
+  transform: translateY(112%);
+  opacity: 0;
+  transition:
+    transform 980ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 700ms ease;
+  transition-delay: calc(var(--line-index, 0) * 90ms);
+  will-change: transform;
+}
+
+.line-reveal.is-line-visible .line-inner {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Do not reveal lines inside the editor drawer or header. */
+.editor-dialog .line-reveal .line-inner,
+.editor-lock .line-reveal .line-inner,
+.site-header .line-reveal .line-inner {
+  transform: none;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-transition {
+    display: none;
+  }
+
+  .line-reveal .line-inner {
+    transform: none;
+    opacity: 1;
+    transition: none;
+  }
+}

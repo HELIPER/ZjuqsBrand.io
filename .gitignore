@@ -1,10 +1,8 @@
-.edge-profile/
 .edge-*/
+.edge-profile/
 .download-test/
+mp-*.png
 test-*.png
-final-*.png
-glass-*.png
-qingsu-*.png
 __pycache__/
 .DS_Store
 Thumbs.db

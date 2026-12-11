@@ -1,0 +1,183 @@
+@charset "UTF-8";
+
+/* ==========================================================================
+   QINGSU — 3D TILTED GALLERY
+   Homepage visual index. Cards are positioned by JS in a shallow 3D stage;
+   the active card is centred and outlined, side cards recede and tilt.
+   ========================================================================== */
+
+.tilt-section {
+  overflow: hidden;
+}
+
+.tilt-gallery {
+  position: relative;
+  margin-top: clamp(10px, 2vw, 24px);
+}
+
+.tilt-stage {
+  position: relative;
+  height: clamp(360px, 52vw, 560px);
+  perspective: 1350px;
+  perspective-origin: 50% 44%;
+  outline: 0;
+}
+
+.tilt-stage:focus-visible {
+  outline: 1px solid rgba(216, 255, 99, 0.45);
+  outline-offset: 10px;
+}
+
+.tilt-card {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: clamp(175px, 19vw, 250px);
+  aspect-ratio: 0.78;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 15px;
+  background: var(--ink-3);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.46);
+  transform: translate(-50%, -50%);
+  transform-style: preserve-3d;
+  transition:
+    transform 680ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 520ms ease,
+    filter 520ms ease,
+    border-color 520ms ease,
+    box-shadow 520ms ease;
+  will-change: transform, opacity, filter;
+  cursor: pointer;
+}
+
+.tilt-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 900ms var(--ease), filter 680ms ease;
+}
+
+.tilt-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(5, 8, 6, 0.82), transparent 46%);
+  pointer-events: none;
+}
+
+.tilt-card figcaption {
+  position: absolute;
+  left: 13px;
+  right: 13px;
+  bottom: 12px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--text);
+  font-family: var(--font-brand);
+  font-size: 8px;
+  letter-spacing: 0.06em;
+}
+
+.tilt-card figcaption strong {
+  font-weight: 500;
+}
+
+.tilt-card-index {
+  color: var(--lime);
+  font-size: 7px;
+}
+
+.tilt-card.is-active {
+  border-color: rgba(216, 255, 99, 0.68);
+  box-shadow:
+    0 30px 90px rgba(0, 0, 0, 0.56),
+    0 0 0 1px rgba(216, 255, 99, 0.28),
+    0 0 44px rgba(216, 255, 99, 0.12);
+}
+
+.tilt-card.is-active img {
+  transform: scale(1.04);
+}
+
+.tilt-card.is-hidden {
+  opacity: 0 !important;
+  pointer-events: none;
+}
+
+.tilt-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.tilt-arrow {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--soft);
+  font-size: 15px;
+  cursor: pointer;
+  transition: border-color 180ms ease, color 180ms ease;
+}
+
+.tilt-arrow:hover {
+  border-color: var(--lime);
+  color: var(--lime);
+}
+
+.tilt-count {
+  min-width: 58px;
+  color: var(--lime);
+  font-family: var(--font-brand);
+  font-size: 8px;
+  letter-spacing: 0.1em;
+}
+
+.tilt-hint {
+  margin-left: auto;
+  color: var(--muted);
+  font-family: var(--font-brand);
+  font-size: 7.5px;
+  letter-spacing: 0.08em;
+}
+
+@media (max-width: 720px) {
+  .tilt-stage {
+    height: 340px;
+    perspective: 900px;
+  }
+
+  .tilt-card {
+    width: 145px;
+    border-radius: 11px;
+  }
+
+  .tilt-card figcaption {
+    left: 9px;
+    right: 9px;
+    bottom: 8px;
+    font-size: 7px;
+  }
+
+  .tilt-hint {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tilt-card,
+  .tilt-card img {
+    transition: none;
+  }
+}

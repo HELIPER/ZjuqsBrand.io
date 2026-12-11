@@ -1,13 +1,15 @@
 /*
-  浙大青素品牌运营部 · 页面导出的内容文件
-  用这个文件替换仓库里的 data/content.js，然后提交到 GitHub。
+  浙大青素品牌运营部 · 多页面站点数据
+  ------------------------------------------------------------
+  这是整站的内容源。页面、目录、文件列表、作者信息和页脚都从这里读取。
+  修改后刷新页面即可。图片路径、文件路径均相对于项目根目录。
 */
-window.QINGSU_CONTENT = {
+window.QINGSU_DATA = {
   "meta": {
     "brand": "ZJUQS-Brand",
     "brandCn": "浙大青素品牌运营部",
-    "title": "ZJUQS-Brand 浙大青素品牌运营部 · 也被认真记住。",
-    "description": "ZJUQS-Brand 浙大青素品牌运营部：浙江大学青素品牌运营部，负责青素品牌的视觉、内容、传播与内部协作。我们用摄影记录现场，用文字校准语气，用设计压缩观点，让品牌在每一次出现里保持一致，也保持新鲜。",
+    "title": "浙大青素品牌运营部 · 让品牌被看见，也被认真记住",
+    "description": "浙江大学青素品牌运营部：负责青素品牌的视觉、内容、传播与内部协作。摄影、推文、海报与内建，记录青素品牌的视觉、内容与共同现场。",
     "heroKicker": "ZJU QINGSU / BRAND OPERATIONS",
     "heroTitle": [
       "让品牌被看见，",
@@ -33,16 +35,17 @@ window.QINGSU_CONTENT = {
       }
     ]
   },
+  "theme": {
+    "fontSans": "\"Noto Sans SC\", \"Geist\", \"Inter\", system-ui, sans-serif",
+    "fontBrand": "\"Geist\", \"Noto Sans SC\", \"Inter\", system-ui, sans-serif",
+    "fontDisplay": "\"Noto Serif SC\", \"Songti SC\", \"SimSun\", serif",
+    "accent": "#d8ff63"
+  },
   "sections": {
-    "requirements": {
-      "kicker": "01 / DAILY PRACTICE",
-      "title": "日常工作要求",
-      "lead": "四个职能小组，四种看品牌的方式。规则不是限制，而是让青素的每一次出现都稳定、准确、有温度。"
-    },
     "calendar": {
       "kicker": "02 / WORKING CALENDAR",
       "title": "工作日历",
-      "lead": "把青素的拍摄、发布、评审与内建放在同一张图上。点击日期查看当天安排，编辑模式下可直接增删。"
+      "lead": "把青素的拍摄、发布、评审与内建放在同一张图上。点击日期查看当天安排，按小组筛选当月节奏。"
     },
     "materials": {
       "kicker": "03 / SELECTED WORK",
@@ -84,6 +87,113 @@ window.QINGSU_CONTENT = {
         "原片完整保留，命名为「日期_项目_摄影师」，48 小时内完成初修。",
         "涉及人物肖像必须取得书面授权，敏感画面先内部复核。",
         "每周五 17:00 前完成一次本周视觉复盘，沉淀 3 条可复用经验。"
+      ],
+      "slug": "photography",
+      "page": "departments/photography.html",
+      "members": [
+        {
+          "name": "摄影负责人",
+          "role": "统筹 / 现场拍摄",
+          "email": "photography@qingsu.zju.edu.cn",
+          "wechat": "qingsu_photo",
+          "bio": "负责拍摄计划、现场判断与最终交付。"
+        },
+        {
+          "name": "后期协作",
+          "role": "初修 / 资产归档",
+          "email": "photo.edit@qingsu.zju.edu.cn",
+          "wechat": "qingsu_edit",
+          "bio": "负责初修、色彩统一与影像资产索引。"
+        },
+        {
+          "name": "内容记录",
+          "role": "脚本 / 采访",
+          "email": "photo.story@qingsu.zju.edu.cn",
+          "wechat": "qingsu_story",
+          "bio": "负责现场文字、人物采访与拍摄脚本。"
+        }
+      ],
+      "files": [
+        {
+          "id": "photo-review",
+          "title": "摄影组 2026 视觉复盘",
+          "category": "年度复盘",
+          "year": "2026",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/photography-2026-review.pdf",
+          "size": "258 KB",
+          "description": "年度拍摄、现场记录与视觉资产整理。"
+        },
+        {
+          "id": "photo-handbook",
+          "title": "摄影执行手册",
+          "category": "执行规范",
+          "year": "2026",
+          "format": "DOCX",
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "path": "assets/files/photography-handbook.docx",
+          "size": "36 KB",
+          "description": "从拍摄前准备到原片归档的完整流程。"
+        },
+        {
+          "id": "photo-archive",
+          "title": "影像资产归档表",
+          "category": "归档表",
+          "year": "2026",
+          "format": "XLSX",
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "path": "assets/files/photography-archive.xlsx",
+          "size": "5 KB",
+          "description": "按日期、项目、摄影师与文件类型建立的索引。"
+        },
+        {
+          "id": "brand-guideline",
+          "title": "青素品牌视觉手册",
+          "category": "品牌手册",
+          "year": "2025",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/brand-guideline.pdf",
+          "size": "245 KB",
+          "description": "品牌色彩、字体、图形与影像使用规范。"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "assets/departments/gallery/photography-01.webp",
+          "alt": "冰川影像 01",
+          "caption": "现场 / 冰川的纹理"
+        },
+        {
+          "src": "assets/departments/gallery/photography-02.webp",
+          "alt": "冰川影像 02",
+          "caption": "现场 / 光线的边缘"
+        },
+        {
+          "src": "assets/departments/gallery/photography-03.webp",
+          "alt": "冰川影像 03",
+          "caption": "现场 / 蓝色的层次"
+        },
+        {
+          "src": "assets/departments/gallery/photography-04.webp",
+          "alt": "冰川影像 04",
+          "caption": "现场 / 被记录的时间"
+        }
+      ],
+      "stats": [
+        {
+          "value": "4",
+          "label": "归档文件"
+        },
+        {
+          "value": "3",
+          "label": "小组成员"
+        },
+        {
+          "value": "4",
+          "label": "现场书页"
+        }
       ]
     },
     {
@@ -109,6 +219,113 @@ window.QINGSU_CONTENT = {
         "发布后 2 小时内回复评论与私信，异常反馈同步群内。",
         "每周一输出上周数据复盘，至少提出 1 个下周实验。",
         "禁止使用未授权字体、图片与未确认的外部数据。"
+      ],
+      "slug": "social",
+      "page": "departments/social.html",
+      "members": [
+        {
+          "name": "推文负责人",
+          "role": "选题 / 终审",
+          "email": "social@qingsu.zju.edu.cn",
+          "wechat": "qingsu_social",
+          "bio": "负责账号语气、选题节奏与最终发布。"
+        },
+        {
+          "name": "编辑",
+          "role": "写作 / 采访",
+          "email": "social.edit@qingsu.zju.edu.cn",
+          "wechat": "qingsu_write",
+          "bio": "负责长文、专题与人物采访的写作。"
+        },
+        {
+          "name": "社群运营",
+          "role": "发布 / 互动",
+          "email": "social.community@qingsu.zju.edu.cn",
+          "wechat": "qingsu_community",
+          "bio": "负责评论、私信、社群反馈与数据记录。"
+        }
+      ],
+      "files": [
+        {
+          "id": "social-review",
+          "title": "推文组 2026 内容复盘",
+          "category": "年度复盘",
+          "year": "2026",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/social-2026-review.pdf",
+          "size": "252 KB",
+          "description": "年度选题、发布节奏与互动数据复盘。"
+        },
+        {
+          "id": "social-handbook",
+          "title": "推文编辑规范",
+          "category": "执行规范",
+          "year": "2026",
+          "format": "DOCX",
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "path": "assets/files/social-handbook.docx",
+          "size": "36 KB",
+          "description": "选题、写作、发布与反馈的标准流程。"
+        },
+        {
+          "id": "content-index",
+          "title": "年度内容索引",
+          "category": "归档表",
+          "year": "2026",
+          "format": "XLSX",
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "path": "assets/files/content-index.xlsx",
+          "size": "5 KB",
+          "description": "所有已发布内容的日期、类型、负责人和归档位置。"
+        },
+        {
+          "id": "brand-guideline",
+          "title": "青素品牌视觉手册",
+          "category": "品牌手册",
+          "year": "2025",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/brand-guideline.pdf",
+          "size": "245 KB",
+          "description": "品牌色彩、字体、图形与影像使用规范。"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "assets/departments/gallery/social-01.webp",
+          "alt": "沙丘影像 01",
+          "caption": "现场 / 风的方向"
+        },
+        {
+          "src": "assets/departments/gallery/social-02.webp",
+          "alt": "沙丘影像 02",
+          "caption": "现场 / 沙的层次"
+        },
+        {
+          "src": "assets/departments/gallery/social-03.webp",
+          "alt": "沙丘影像 03",
+          "caption": "现场 / 落日的温度"
+        },
+        {
+          "src": "assets/departments/gallery/social-04.webp",
+          "alt": "沙丘影像 04",
+          "caption": "现场 / 一条很长的线"
+        }
+      ],
+      "stats": [
+        {
+          "value": "4",
+          "label": "归档文件"
+        },
+        {
+          "value": "3",
+          "label": "小组成员"
+        },
+        {
+          "value": "4",
+          "label": "现场书页"
+        }
       ]
     },
     {
@@ -134,6 +351,113 @@ window.QINGSU_CONTENT = {
         "交付文件包含可编辑源文件、PDF、PNG 与字体清单。",
         "印刷前完成打样与色彩校验，保留 3mm 出血。",
         "所有输出统一归档至 assets/materials/年份_项目/。"
+      ],
+      "slug": "poster",
+      "page": "departments/poster.html",
+      "members": [
+        {
+          "name": "海报负责人",
+          "role": "概念 / 视觉统筹",
+          "email": "poster@qingsu.zju.edu.cn",
+          "wechat": "qingsu_poster",
+          "bio": "负责概念方向、视觉系统与最终审批。"
+        },
+        {
+          "name": "视觉设计",
+          "role": "排版 / 图形",
+          "email": "poster.design@qingsu.zju.edu.cn",
+          "wechat": "qingsu_design",
+          "bio": "负责字体、版式、图形与延展设计。"
+        },
+        {
+          "name": "印刷对接",
+          "role": "打样 / 物料",
+          "email": "poster.print@qingsu.zju.edu.cn",
+          "wechat": "qingsu_print",
+          "bio": "负责印前检查、打样与物料验收。"
+        }
+      ],
+      "files": [
+        {
+          "id": "poster-review",
+          "title": "海报组 2026 作品集",
+          "category": "年度复盘",
+          "year": "2026",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/poster-2026-review.pdf",
+          "size": "256 KB",
+          "description": "年度品牌海报、活动视觉与印刷物料存档。"
+        },
+        {
+          "id": "poster-delivery",
+          "title": "海报交付规范",
+          "category": "执行规范",
+          "year": "2026",
+          "format": "DOCX",
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "path": "assets/files/poster-delivery.docx",
+          "size": "36 KB",
+          "description": "接需求、出草图、交付与归档的规范。"
+        },
+        {
+          "id": "poster-pitch",
+          "title": "2027 品牌视觉方向提案",
+          "category": "提案",
+          "year": "2026",
+          "format": "PPTX",
+          "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "path": "assets/files/poster-pitch.pptx",
+          "size": "30 KB",
+          "description": "延续与断开两个方向的内部讨论稿。"
+        },
+        {
+          "id": "brand-guideline",
+          "title": "青素品牌视觉手册",
+          "category": "品牌手册",
+          "year": "2025",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/brand-guideline.pdf",
+          "size": "245 KB",
+          "description": "品牌色彩、字体、图形与影像使用规范。"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "assets/departments/gallery/poster-01.webp",
+          "alt": "火山影像 01",
+          "caption": "现场 / 地表的能量"
+        },
+        {
+          "src": "assets/departments/gallery/poster-02.webp",
+          "alt": "火山影像 02",
+          "caption": "现场 / 红色的路径"
+        },
+        {
+          "src": "assets/departments/gallery/poster-03.webp",
+          "alt": "火山影像 03",
+          "caption": "现场 / 夜色与熔岩"
+        },
+        {
+          "src": "assets/departments/gallery/poster-04.webp",
+          "alt": "火山影像 04",
+          "caption": "现场 / 仍在形成"
+        }
+      ],
+      "stats": [
+        {
+          "value": "4",
+          "label": "归档文件"
+        },
+        {
+          "value": "3",
+          "label": "小组成员"
+        },
+        {
+          "value": "4",
+          "label": "现场书页"
+        }
       ]
     },
     {
@@ -159,6 +483,113 @@ window.QINGSU_CONTENT = {
         "每月最后一周组织一次跨组共创，输出可执行的下月选题。",
         "新成员入职 7 天内完成工具、流程与文化三份清单。",
         "公共空间每日离场前复位，物料借用登记后归位。"
+      ],
+      "slug": "inside",
+      "page": "departments/inside.html",
+      "members": [
+        {
+          "name": "内建负责人",
+          "role": "流程 / 协作",
+          "email": "inside@qingsu.zju.edu.cn",
+          "wechat": "qingsu_inside",
+          "bio": "负责例会、文档规范与跨组协作。"
+        },
+        {
+          "name": "文档与流程",
+          "role": "文档 / 复盘",
+          "email": "inside.docs@qingsu.zju.edu.cn",
+          "wechat": "qingsu_docs",
+          "bio": "负责模板、会议结论与知识库维护。"
+        },
+        {
+          "name": "空间与物料",
+          "role": "空间 / 物料",
+          "email": "inside.space@qingsu.zju.edu.cn",
+          "wechat": "qingsu_space",
+          "bio": "负责公共空间、物料借用与活动执行。"
+        }
+      ],
+      "files": [
+        {
+          "id": "inside-review",
+          "title": "内建组 2026 协作报告",
+          "category": "年度复盘",
+          "year": "2026",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/inside-2026-review.pdf",
+          "size": "251 KB",
+          "description": "会议、文档、空间与团队协作的年度总结。"
+        },
+        {
+          "id": "inside-handbook",
+          "title": "部门协作手册",
+          "category": "执行规范",
+          "year": "2026",
+          "format": "DOCX",
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "path": "assets/files/inside-handbook.docx",
+          "size": "36 KB",
+          "description": "例会、文档、空间与物料借用的协作约定。"
+        },
+        {
+          "id": "inside-budget",
+          "title": "年度物料预算",
+          "category": "预算表",
+          "year": "2026",
+          "format": "XLSX",
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "path": "assets/files/inside-budget.xlsx",
+          "size": "5 KB",
+          "description": "帆布袋、贴纸与笔记本的成本和状态。"
+        },
+        {
+          "id": "photo-release",
+          "title": "肖像授权模板",
+          "category": "模板",
+          "year": "2025",
+          "format": "DOCX",
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "path": "assets/files/photo-release.docx",
+          "size": "36 KB",
+          "description": "人物拍摄前需要完成的书面授权模板。"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "assets/departments/gallery/inside-01.webp",
+          "alt": "团队徒步 01",
+          "caption": "现场 / 一起往前走"
+        },
+        {
+          "src": "assets/departments/gallery/inside-02.webp",
+          "alt": "团队徒步 02",
+          "caption": "现场 / 山脊上的队伍"
+        },
+        {
+          "src": "assets/departments/gallery/inside-03.webp",
+          "alt": "团队徒步 03",
+          "caption": "现场 / 早于日出的出发"
+        },
+        {
+          "src": "assets/departments/gallery/inside-04.webp",
+          "alt": "团队徒步 04",
+          "caption": "现场 / 共同的现场"
+        }
+      ],
+      "stats": [
+        {
+          "value": "4",
+          "label": "归档文件"
+        },
+        {
+          "value": "3",
+          "label": "小组成员"
+        },
+        {
+          "value": "4",
+          "label": "现场书页"
+        }
       ]
     }
   ],
@@ -359,7 +790,61 @@ window.QINGSU_CONTENT = {
         "字体",
         "冬季"
       ],
-      "link": ""
+      "link": "",
+      "author": {
+        "name": "青素海报组",
+        "role": "视觉设计 / 排版",
+        "email": "poster@qingsu.zju.edu.cn",
+        "bio": "负责青素品牌海报、活动视觉与印刷物料。习惯先把观点压成一个清楚的画面，再处理细节。"
+      },
+      "files": [
+        {
+          "id": "poster-review",
+          "title": "海报组 2026 作品集",
+          "category": "年度复盘",
+          "year": "2026",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/poster-2026-review.pdf",
+          "size": "256 KB",
+          "description": "年度品牌海报、活动视觉与印刷物料存档。"
+        },
+        {
+          "id": "poster-delivery",
+          "title": "海报交付规范",
+          "category": "执行规范",
+          "year": "2026",
+          "format": "DOCX",
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "path": "assets/files/poster-delivery.docx",
+          "size": "36 KB",
+          "description": "接需求、出草图、交付与归档的规范。"
+        },
+        {
+          "id": "poster-pitch",
+          "title": "2027 品牌视觉方向提案",
+          "category": "提案",
+          "year": "2026",
+          "format": "PPTX",
+          "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "path": "assets/files/poster-pitch.pptx",
+          "size": "30 KB",
+          "description": "延续与断开两个方向的内部讨论稿。"
+        },
+        {
+          "id": "brand-guideline",
+          "title": "青素品牌视觉手册",
+          "category": "品牌手册",
+          "year": "2025",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/brand-guideline.pdf",
+          "size": "245 KB",
+          "description": "品牌色彩、字体、图形与影像使用规范。"
+        }
+      ],
+      "content": "青素冬季品牌海报。用山的层叠与海的水平线，讲一种既远又近的观看。\n\n创作说明：这张作品服务于青素 2026 年的品牌表达。我们在品牌海报、字体之间寻找平衡，让它既能独立成立，也能放回完整的品牌系统中使用。",
+      "license": "内部展示 / 已授权"
     },
     {
       "id": "mat-002",
@@ -375,7 +860,61 @@ window.QINGSU_CONTENT = {
         "系列",
         "荧光绿"
       ],
-      "link": ""
+      "link": "",
+      "author": {
+        "name": "青素海报组",
+        "role": "视觉设计 / 排版",
+        "email": "poster@qingsu.zju.edu.cn",
+        "bio": "负责青素品牌海报、活动视觉与印刷物料。习惯先把观点压成一个清楚的画面，再处理细节。"
+      },
+      "files": [
+        {
+          "id": "poster-review",
+          "title": "海报组 2026 作品集",
+          "category": "年度复盘",
+          "year": "2026",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/poster-2026-review.pdf",
+          "size": "256 KB",
+          "description": "年度品牌海报、活动视觉与印刷物料存档。"
+        },
+        {
+          "id": "poster-delivery",
+          "title": "海报交付规范",
+          "category": "执行规范",
+          "year": "2026",
+          "format": "DOCX",
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "path": "assets/files/poster-delivery.docx",
+          "size": "36 KB",
+          "description": "接需求、出草图、交付与归档的规范。"
+        },
+        {
+          "id": "poster-pitch",
+          "title": "2027 品牌视觉方向提案",
+          "category": "提案",
+          "year": "2026",
+          "format": "PPTX",
+          "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "path": "assets/files/poster-pitch.pptx",
+          "size": "30 KB",
+          "description": "延续与断开两个方向的内部讨论稿。"
+        },
+        {
+          "id": "brand-guideline",
+          "title": "青素品牌视觉手册",
+          "category": "品牌手册",
+          "year": "2025",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/brand-guideline.pdf",
+          "size": "245 KB",
+          "description": "品牌色彩、字体、图形与影像使用规范。"
+        }
+      ],
+      "content": "青素字体实验系列第 3 期。把噪音从干扰变成一种可被编排的节奏。\n\n创作说明：这张作品服务于青素 2026 年的品牌表达。我们在字体实验、系列之间寻找平衡，让它既能独立成立，也能放回完整的品牌系统中使用。",
+      "license": "内部展示 / 已授权"
     },
     {
       "id": "mat-003",
@@ -391,7 +930,61 @@ window.QINGSU_CONTENT = {
         "极简",
         "编辑设计"
       ],
-      "link": ""
+      "link": "",
+      "author": {
+        "name": "青素海报组",
+        "role": "视觉设计 / 排版",
+        "email": "poster@qingsu.zju.edu.cn",
+        "bio": "负责青素品牌海报、活动视觉与印刷物料。习惯先把观点压成一个清楚的画面，再处理细节。"
+      },
+      "files": [
+        {
+          "id": "poster-review",
+          "title": "海报组 2026 作品集",
+          "category": "年度复盘",
+          "year": "2026",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/poster-2026-review.pdf",
+          "size": "256 KB",
+          "description": "年度品牌海报、活动视觉与印刷物料存档。"
+        },
+        {
+          "id": "poster-delivery",
+          "title": "海报交付规范",
+          "category": "执行规范",
+          "year": "2026",
+          "format": "DOCX",
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "path": "assets/files/poster-delivery.docx",
+          "size": "36 KB",
+          "description": "接需求、出草图、交付与归档的规范。"
+        },
+        {
+          "id": "poster-pitch",
+          "title": "2027 品牌视觉方向提案",
+          "category": "提案",
+          "year": "2026",
+          "format": "PPTX",
+          "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "path": "assets/files/poster-pitch.pptx",
+          "size": "30 KB",
+          "description": "延续与断开两个方向的内部讨论稿。"
+        },
+        {
+          "id": "brand-guideline",
+          "title": "青素品牌视觉手册",
+          "category": "品牌手册",
+          "year": "2025",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/brand-guideline.pdf",
+          "size": "245 KB",
+          "description": "品牌色彩、字体、图形与影像使用规范。"
+        }
+      ],
+      "content": "青素品牌哲学海报。没有被说出的部分，也应该成为品牌的一部分。\n\n创作说明：这张作品服务于青素 2026 年的品牌表达。我们在品牌哲学、极简之间寻找平衡，让它既能独立成立，也能放回完整的品牌系统中使用。",
+      "license": "内部展示 / 已授权"
     },
     {
       "id": "mat-004",
@@ -407,7 +1000,61 @@ window.QINGSU_CONTENT = {
         "插画",
         "橙色"
       ],
-      "link": ""
+      "link": "",
+      "author": {
+        "name": "青素海报组",
+        "role": "视觉设计 / 排版",
+        "email": "poster@qingsu.zju.edu.cn",
+        "bio": "负责青素品牌海报、活动视觉与印刷物料。习惯先把观点压成一个清楚的画面，再处理细节。"
+      },
+      "files": [
+        {
+          "id": "poster-review",
+          "title": "海报组 2026 作品集",
+          "category": "年度复盘",
+          "year": "2026",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/poster-2026-review.pdf",
+          "size": "256 KB",
+          "description": "年度品牌海报、活动视觉与印刷物料存档。"
+        },
+        {
+          "id": "poster-delivery",
+          "title": "海报交付规范",
+          "category": "执行规范",
+          "year": "2026",
+          "format": "DOCX",
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "path": "assets/files/poster-delivery.docx",
+          "size": "36 KB",
+          "description": "接需求、出草图、交付与归档的规范。"
+        },
+        {
+          "id": "poster-pitch",
+          "title": "2027 品牌视觉方向提案",
+          "category": "提案",
+          "year": "2026",
+          "format": "PPTX",
+          "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "path": "assets/files/poster-pitch.pptx",
+          "size": "30 KB",
+          "description": "延续与断开两个方向的内部讨论稿。"
+        },
+        {
+          "id": "brand-guideline",
+          "title": "青素品牌视觉手册",
+          "category": "品牌手册",
+          "year": "2025",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/brand-guideline.pdf",
+          "size": "245 KB",
+          "description": "品牌色彩、字体、图形与影像使用规范。"
+        }
+      ],
+      "content": "青素年度主题海报。迁徙不是离开，而是带着自己的坐标移动。\n\n创作说明：这张作品服务于青素 2025 年的品牌表达。我们在年度主题、插画之间寻找平衡，让它既能独立成立，也能放回完整的品牌系统中使用。",
+      "license": "内部展示 / 已授权"
     },
     {
       "id": "mat-005",
@@ -423,7 +1070,61 @@ window.QINGSU_CONTENT = {
         "发布",
         "渐变"
       ],
-      "link": ""
+      "link": "",
+      "author": {
+        "name": "青素海报组",
+        "role": "视觉设计 / 排版",
+        "email": "poster@qingsu.zju.edu.cn",
+        "bio": "负责青素品牌海报、活动视觉与印刷物料。习惯先把观点压成一个清楚的画面，再处理细节。"
+      },
+      "files": [
+        {
+          "id": "poster-review",
+          "title": "海报组 2026 作品集",
+          "category": "年度复盘",
+          "year": "2026",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/poster-2026-review.pdf",
+          "size": "256 KB",
+          "description": "年度品牌海报、活动视觉与印刷物料存档。"
+        },
+        {
+          "id": "poster-delivery",
+          "title": "海报交付规范",
+          "category": "执行规范",
+          "year": "2026",
+          "format": "DOCX",
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "path": "assets/files/poster-delivery.docx",
+          "size": "36 KB",
+          "description": "接需求、出草图、交付与归档的规范。"
+        },
+        {
+          "id": "poster-pitch",
+          "title": "2027 品牌视觉方向提案",
+          "category": "提案",
+          "year": "2026",
+          "format": "PPTX",
+          "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "path": "assets/files/poster-pitch.pptx",
+          "size": "30 KB",
+          "description": "延续与断开两个方向的内部讨论稿。"
+        },
+        {
+          "id": "brand-guideline",
+          "title": "青素品牌视觉手册",
+          "category": "品牌手册",
+          "year": "2025",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/brand-guideline.pdf",
+          "size": "245 KB",
+          "description": "品牌色彩、字体、图形与影像使用规范。"
+        }
+      ],
+      "content": "青素品牌升级发布视觉。新的语气不是更响，而是更清楚。\n\n创作说明：这张作品服务于青素 2025 年的品牌表达。我们在品牌升级、发布之间寻找平衡，让它既能独立成立，也能放回完整的品牌系统中使用。",
+      "license": "内部展示 / 已授权"
     },
     {
       "id": "mat-006",
@@ -439,7 +1140,61 @@ window.QINGSU_CONTENT = {
         "拼贴",
         "编辑"
       ],
-      "link": ""
+      "link": "",
+      "author": {
+        "name": "青素海报组",
+        "role": "视觉设计 / 排版",
+        "email": "poster@qingsu.zju.edu.cn",
+        "bio": "负责青素品牌海报、活动视觉与印刷物料。习惯先把观点压成一个清楚的画面，再处理细节。"
+      },
+      "files": [
+        {
+          "id": "poster-review",
+          "title": "海报组 2026 作品集",
+          "category": "年度复盘",
+          "year": "2026",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/poster-2026-review.pdf",
+          "size": "256 KB",
+          "description": "年度品牌海报、活动视觉与印刷物料存档。"
+        },
+        {
+          "id": "poster-delivery",
+          "title": "海报交付规范",
+          "category": "执行规范",
+          "year": "2026",
+          "format": "DOCX",
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "path": "assets/files/poster-delivery.docx",
+          "size": "36 KB",
+          "description": "接需求、出草图、交付与归档的规范。"
+        },
+        {
+          "id": "poster-pitch",
+          "title": "2027 品牌视觉方向提案",
+          "category": "提案",
+          "year": "2026",
+          "format": "PPTX",
+          "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "path": "assets/files/poster-pitch.pptx",
+          "size": "30 KB",
+          "description": "延续与断开两个方向的内部讨论稿。"
+        },
+        {
+          "id": "brand-guideline",
+          "title": "青素品牌视觉手册",
+          "category": "品牌手册",
+          "year": "2025",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/brand-guideline.pdf",
+          "size": "245 KB",
+          "description": "品牌色彩、字体、图形与影像使用规范。"
+        }
+      ],
+      "content": "青素年度回顾海报。宏大的叙事，最后都落在具体的一天里。\n\n创作说明：这张作品服务于青素 2024 年的品牌表达。我们在年度回顾、拼贴之间寻找平衡，让它既能独立成立，也能放回完整的品牌系统中使用。",
+      "license": "内部展示 / 已授权"
     },
     {
       "id": "mat-007",
@@ -455,7 +1210,50 @@ window.QINGSU_CONTENT = {
         "品牌观点",
         "社交"
       ],
-      "link": ""
+      "link": "",
+      "author": {
+        "name": "青素推文组",
+        "role": "编辑 / 内容策划",
+        "email": "social@qingsu.zju.edu.cn",
+        "bio": "负责青素品牌账号的选题、写作与发布。相信好的内容不是声音更大，而是更早看见。"
+      },
+      "files": [
+        {
+          "id": "social-review",
+          "title": "推文组 2026 内容复盘",
+          "category": "年度复盘",
+          "year": "2026",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/social-2026-review.pdf",
+          "size": "252 KB",
+          "description": "年度选题、发布节奏与互动数据复盘。"
+        },
+        {
+          "id": "social-handbook",
+          "title": "推文编辑规范",
+          "category": "执行规范",
+          "year": "2026",
+          "format": "DOCX",
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "path": "assets/files/social-handbook.docx",
+          "size": "36 KB",
+          "description": "选题、写作、发布与反馈的标准流程。"
+        },
+        {
+          "id": "content-index",
+          "title": "年度内容索引",
+          "category": "归档表",
+          "year": "2026",
+          "format": "XLSX",
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "path": "assets/files/content-index.xlsx",
+          "size": "5 KB",
+          "description": "所有已发布内容的日期、类型、负责人和归档位置。"
+        }
+      ],
+      "content": "青素品牌账号高互动金句卡。一次关于内容价值的内部共识，也意外成为外部共鸣。\n\n创作说明：这张作品服务于青素 2026 年的品牌表达。我们在金句卡、品牌观点之间寻找平衡，让它既能独立成立，也能放回完整的品牌系统中使用。",
+      "license": "内部展示 / 已授权"
     },
     {
       "id": "mat-008",
@@ -471,7 +1269,50 @@ window.QINGSU_CONTENT = {
         "清单",
         "系列"
       ],
-      "link": ""
+      "link": "",
+      "author": {
+        "name": "青素推文组",
+        "role": "编辑 / 内容策划",
+        "email": "social@qingsu.zju.edu.cn",
+        "bio": "负责青素品牌账号的选题、写作与发布。相信好的内容不是声音更大，而是更早看见。"
+      },
+      "files": [
+        {
+          "id": "social-review",
+          "title": "推文组 2026 内容复盘",
+          "category": "年度复盘",
+          "year": "2026",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/social-2026-review.pdf",
+          "size": "252 KB",
+          "description": "年度选题、发布节奏与互动数据复盘。"
+        },
+        {
+          "id": "social-handbook",
+          "title": "推文编辑规范",
+          "category": "执行规范",
+          "year": "2026",
+          "format": "DOCX",
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "path": "assets/files/social-handbook.docx",
+          "size": "36 KB",
+          "description": "选题、写作、发布与反馈的标准流程。"
+        },
+        {
+          "id": "content-index",
+          "title": "年度内容索引",
+          "category": "归档表",
+          "year": "2026",
+          "format": "XLSX",
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "path": "assets/files/content-index.xlsx",
+          "size": "5 KB",
+          "description": "所有已发布内容的日期、类型、负责人和归档位置。"
+        }
+      ],
+      "content": "青素每周选题清单的视觉化。让编辑部的讨论过程，也成为可发布的内容。\n\n创作说明：这张作品服务于青素 2026 年的品牌表达。我们在选题、清单之间寻找平衡，让它既能独立成立，也能放回完整的品牌系统中使用。",
+      "license": "内部展示 / 已授权"
     },
     {
       "id": "mat-009",
@@ -487,7 +1328,50 @@ window.QINGSU_CONTENT = {
         "封面",
         "工作方法"
       ],
-      "link": ""
+      "link": "",
+      "author": {
+        "name": "青素推文组",
+        "role": "编辑 / 内容策划",
+        "email": "social@qingsu.zju.edu.cn",
+        "bio": "负责青素品牌账号的选题、写作与发布。相信好的内容不是声音更大，而是更早看见。"
+      },
+      "files": [
+        {
+          "id": "social-review",
+          "title": "推文组 2026 内容复盘",
+          "category": "年度复盘",
+          "year": "2026",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/social-2026-review.pdf",
+          "size": "252 KB",
+          "description": "年度选题、发布节奏与互动数据复盘。"
+        },
+        {
+          "id": "social-handbook",
+          "title": "推文编辑规范",
+          "category": "执行规范",
+          "year": "2026",
+          "format": "DOCX",
+          "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "path": "assets/files/social-handbook.docx",
+          "size": "36 KB",
+          "description": "选题、写作、发布与反馈的标准流程。"
+        },
+        {
+          "id": "content-index",
+          "title": "年度内容索引",
+          "category": "归档表",
+          "year": "2026",
+          "format": "XLSX",
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "path": "assets/files/content-index.xlsx",
+          "size": "5 KB",
+          "description": "所有已发布内容的日期、类型、负责人和归档位置。"
+        }
+      ],
+      "content": "青素专题系列封面。记录那些不在中心、却更早看见变化的工作方式。\n\n创作说明：这张作品服务于青素 2025 年的品牌表达。我们在专题、封面之间寻找平衡，让它既能独立成立，也能放回完整的品牌系统中使用。",
+      "license": "内部展示 / 已授权"
     },
     {
       "id": "mat-010",
@@ -503,7 +1387,50 @@ window.QINGSU_CONTENT = {
         "帆布袋",
         "品牌"
       ],
-      "link": ""
+      "link": "",
+      "author": {
+        "name": "青素视觉组",
+        "role": "品牌周边 / 物料",
+        "email": "design@qingsu.zju.edu.cn",
+        "bio": "负责把青素的视觉语言延伸到可以被触摸的物件上，让品牌从屏幕走进日常。"
+      },
+      "files": [
+        {
+          "id": "brand-guideline",
+          "title": "青素品牌视觉手册",
+          "category": "品牌手册",
+          "year": "2025",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/brand-guideline.pdf",
+          "size": "245 KB",
+          "description": "品牌色彩、字体、图形与影像使用规范。"
+        },
+        {
+          "id": "content-index",
+          "title": "年度内容索引",
+          "category": "归档表",
+          "year": "2026",
+          "format": "XLSX",
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "path": "assets/files/content-index.xlsx",
+          "size": "5 KB",
+          "description": "所有已发布内容的日期、类型、负责人和归档位置。"
+        },
+        {
+          "id": "inside-budget",
+          "title": "年度物料预算",
+          "category": "预算表",
+          "year": "2026",
+          "format": "XLSX",
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "path": "assets/files/inside-budget.xlsx",
+          "size": "5 KB",
+          "description": "帆布袋、贴纸与笔记本的成本和状态。"
+        }
+      ],
+      "content": "青素品牌周边第 1 件。把品牌带走，也把日常带回现场。\n\n创作说明：这张作品服务于青素 2026 年的品牌表达。我们在周边、帆布袋之间寻找平衡，让它既能独立成立，也能放回完整的品牌系统中使用。",
+      "license": "内部展示 / 已授权"
     },
     {
       "id": "mat-011",
@@ -519,7 +1446,50 @@ window.QINGSU_CONTENT = {
         "笔记本",
         "内建"
       ],
-      "link": ""
+      "link": "",
+      "author": {
+        "name": "青素视觉组",
+        "role": "品牌周边 / 物料",
+        "email": "design@qingsu.zju.edu.cn",
+        "bio": "负责把青素的视觉语言延伸到可以被触摸的物件上，让品牌从屏幕走进日常。"
+      },
+      "files": [
+        {
+          "id": "brand-guideline",
+          "title": "青素品牌视觉手册",
+          "category": "品牌手册",
+          "year": "2025",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/brand-guideline.pdf",
+          "size": "245 KB",
+          "description": "品牌色彩、字体、图形与影像使用规范。"
+        },
+        {
+          "id": "content-index",
+          "title": "年度内容索引",
+          "category": "归档表",
+          "year": "2026",
+          "format": "XLSX",
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "path": "assets/files/content-index.xlsx",
+          "size": "5 KB",
+          "description": "所有已发布内容的日期、类型、负责人和归档位置。"
+        },
+        {
+          "id": "inside-budget",
+          "title": "年度物料预算",
+          "category": "预算表",
+          "year": "2026",
+          "format": "XLSX",
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "path": "assets/files/inside-budget.xlsx",
+          "size": "5 KB",
+          "description": "帆布袋、贴纸与笔记本的成本和状态。"
+        }
+      ],
+      "content": "给青素的每一次拍摄、会议与路上偶遇准备的空白。\n\n创作说明：这张作品服务于青素 2025 年的品牌表达。我们在周边、笔记本之间寻找平衡，让它既能独立成立，也能放回完整的品牌系统中使用。",
+      "license": "内部展示 / 已授权"
     },
     {
       "id": "mat-012",
@@ -535,7 +1505,50 @@ window.QINGSU_CONTENT = {
         "贴纸",
         "视觉"
       ],
-      "link": ""
+      "link": "",
+      "author": {
+        "name": "青素视觉组",
+        "role": "品牌周边 / 物料",
+        "email": "design@qingsu.zju.edu.cn",
+        "bio": "负责把青素的视觉语言延伸到可以被触摸的物件上，让品牌从屏幕走进日常。"
+      },
+      "files": [
+        {
+          "id": "brand-guideline",
+          "title": "青素品牌视觉手册",
+          "category": "品牌手册",
+          "year": "2025",
+          "format": "PDF",
+          "mime": "application/pdf",
+          "path": "assets/files/brand-guideline.pdf",
+          "size": "245 KB",
+          "description": "品牌色彩、字体、图形与影像使用规范。"
+        },
+        {
+          "id": "content-index",
+          "title": "年度内容索引",
+          "category": "归档表",
+          "year": "2026",
+          "format": "XLSX",
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "path": "assets/files/content-index.xlsx",
+          "size": "5 KB",
+          "description": "所有已发布内容的日期、类型、负责人和归档位置。"
+        },
+        {
+          "id": "inside-budget",
+          "title": "年度物料预算",
+          "category": "预算表",
+          "year": "2026",
+          "format": "XLSX",
+          "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "path": "assets/files/inside-budget.xlsx",
+          "size": "5 KB",
+          "description": "帆布袋、贴纸与笔记本的成本和状态。"
+        }
+      ],
+      "content": "六枚贴纸，三种形状。适合贴在电脑、行李箱和不想解释的地方。\n\n创作说明：这张作品服务于青素 2026 年的品牌表达。我们在周边、贴纸之间寻找平衡，让它既能独立成立，也能放回完整的品牌系统中使用。",
+      "license": "内部展示 / 已授权"
     }
   ],
   "inspirations": [
@@ -677,6 +1690,267 @@ window.QINGSU_CONTENT = {
       {
         "label": "GitHub",
         "href": "https://github.com/"
+      }
+    ]
+  },
+  "materialCategories": [
+    {
+      "id": "all",
+      "name": "全部素材",
+      "en": "ALL WORK",
+      "type": "",
+      "href": "materials/index.html",
+      "description": "按年份与类型浏览青素历年积累的海报、推文和物料。",
+      "image": "assets/materials/poster-mountains.webp"
+    },
+    {
+      "id": "posters",
+      "name": "海报",
+      "en": "POSTERS",
+      "type": "海报",
+      "href": "materials/posters.html",
+      "description": "品牌海报、活动视觉与字体实验。",
+      "image": "assets/materials/poster-noise.webp"
+    },
+    {
+      "id": "social",
+      "name": "推文",
+      "en": "SOCIAL",
+      "type": "推文",
+      "href": "materials/social.html",
+      "description": "账号内容、专题封面与互动卡片。",
+      "image": "assets/materials/social-quote.webp"
+    },
+    {
+      "id": "merch",
+      "name": "物料",
+      "en": "MERCH",
+      "type": "物料",
+      "href": "materials/merch.html",
+      "description": "帆布袋、笔记本、贴纸与可以被带走的品牌。",
+      "image": "assets/materials/merch-tote.webp"
+    }
+  ],
+  "learning": {
+    "kicker": "04 / LEARNING ARCHIVE",
+    "title": "学习资料",
+    "lead": "品牌规范、执行手册与归档索引。把做过的事整理成可以再次学习、再次使用的方法。",
+    "resources": [
+      {
+        "id": "learning-brand-guideline",
+        "title": "青素品牌视觉手册",
+        "category": "品牌规范",
+        "year": "2025",
+        "format": "PDF",
+        "mime": "application/pdf",
+        "path": "assets/files/brand-guideline.pdf",
+        "size": "245 KB",
+        "description": "品牌色彩、字体、图形与影像使用规范。"
+      },
+      {
+        "id": "learning-photography-handbook",
+        "title": "摄影执行手册",
+        "category": "执行手册",
+        "year": "2026",
+        "format": "DOCX",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "path": "assets/files/photography-handbook.docx",
+        "size": "36 KB",
+        "description": "从前期准备、现场拍摄到归档的完整流程。"
+      },
+      {
+        "id": "learning-social-handbook",
+        "title": "推文写作与发布规范",
+        "category": "执行手册",
+        "year": "2026",
+        "format": "DOCX",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "path": "assets/files/social-handbook.docx",
+        "size": "36 KB",
+        "description": "选题、写作、校对与发布前的检查清单。"
+      },
+      {
+        "id": "learning-poster-delivery",
+        "title": "海报交付规范",
+        "category": "执行手册",
+        "year": "2026",
+        "format": "DOCX",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "path": "assets/files/poster-delivery.docx",
+        "size": "36 KB",
+        "description": "接需求、出草图、交付与归档的规范。"
+      },
+      {
+        "id": "learning-inside-handbook",
+        "title": "内建协作手册",
+        "category": "执行手册",
+        "year": "2026",
+        "format": "DOCX",
+        "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "path": "assets/files/inside-handbook.docx",
+        "size": "36 KB",
+        "description": "内部协作、活动执行与资料沉淀的工作方法。"
+      },
+      {
+        "id": "learning-content-index",
+        "title": "内容归档索引",
+        "category": "归档索引",
+        "year": "2026",
+        "format": "XLSX",
+        "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "path": "assets/files/content-index.xlsx",
+        "size": "8 KB",
+        "description": "按年份与类型整理的内容资产索引。"
+      },
+      {
+        "id": "learning-poster-pitch",
+        "title": "2027 品牌视觉方向提案",
+        "category": "品牌规范",
+        "year": "2026",
+        "format": "PPTX",
+        "mime": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+        "path": "assets/files/poster-pitch.pptx",
+        "size": "30 KB",
+        "description": "延续与断开两个方向的内部讨论稿。"
+      }
+    ]
+  },
+  "navigation": [
+    {
+      "key": "home",
+      "label": "首页",
+      "href": "index.html"
+    },
+    {
+      "key": "departments",
+      "label": "部门工作要求",
+      "children": [
+        {
+          "label": "摄影",
+          "sub": "PHOTOGRAPHY",
+          "href": "departments/photography.html",
+          "color": "#9fd8e3",
+          "description": "先看见，再记录。"
+        },
+        {
+          "label": "推文",
+          "sub": "SOCIAL",
+          "href": "departments/social.html",
+          "color": "#e8b463",
+          "description": "让信号穿过噪音。"
+        },
+        {
+          "label": "海报",
+          "sub": "POSTER",
+          "href": "departments/poster.html",
+          "color": "#f07a50",
+          "description": "一张海报，应该先于语言抵达。"
+        },
+        {
+          "label": "内建",
+          "sub": "INSIDE",
+          "href": "departments/inside.html",
+          "color": "#b7d66a",
+          "description": "先照顾好现场，再谈作品。"
+        }
+      ]
+    },
+    {
+      "key": "calendar",
+      "label": "工作日历",
+      "href": "calendar.html"
+    },
+    {
+      "key": "materials",
+      "label": "素材",
+      "children": [
+        {
+          "label": "全部素材",
+          "sub": "ALL WORK",
+          "href": "materials/index.html",
+          "color": "#d8ff63",
+          "description": "按年份与类型浏览青素历年积累的海报、推文和物料。"
+        },
+        {
+          "label": "海报",
+          "sub": "POSTERS",
+          "href": "materials/posters.html",
+          "color": "#d8ff63",
+          "description": "品牌海报、活动视觉与字体实验。"
+        },
+        {
+          "label": "推文",
+          "sub": "SOCIAL",
+          "href": "materials/social.html",
+          "color": "#d8ff63",
+          "description": "账号内容、专题封面与互动卡片。"
+        },
+        {
+          "label": "物料",
+          "sub": "MERCH",
+          "href": "materials/merch.html",
+          "color": "#d8ff63",
+          "description": "帆布袋、笔记本、贴纸与可以被带走的品牌。"
+        },
+        {
+          "label": "学习资料",
+          "sub": "LEARNING",
+          "href": "materials/learning.html",
+          "color": "#d8ff63",
+          "description": "品牌规范、执行手册与归档索引。"
+        }
+      ]
+    },
+    {
+      "key": "inspiration",
+      "label": "灵感",
+      "href": "inspiration.html"
+    },
+    {
+      "key": "brand",
+      "label": "品牌年鉴",
+      "href": "brand.html"
+    }
+  ],
+  "home": {
+    "lead": "四个职能小组，五个内容入口。把青素的判断、现场与文件放进同一个可以被找到的地方。",
+    "quickTitle": "从这里，进入青素的现场。",
+    "departmentTitle": "四个小组，\n一种观看方式。",
+    "departmentLead": "每个部门都有独立的档案页：往期文件、工作要求、成员联系方式与现场书页。",
+    "visualTitle": "让画面先于语言发生。",
+    "visualLead": "从青素的素材库里抽出 12 个画面，作为进入作品的另一种方式。",
+    "closingTitle": "让品牌，\n成为共同语言。",
+    "closingText": "这里保存的不只是作品，还有每一次判断、每一次协作和每一个可以被重新调用的现场。",
+    "quickLinks": [
+      {
+        "title": "部门工作要求",
+        "en": "DEPARTMENT PRACTICE",
+        "href": "index.html#departments",
+        "description": "四个小组的日常规则、交付标准与部门档案。"
+      },
+      {
+        "title": "工作日历",
+        "en": "CALENDAR",
+        "href": "calendar.html",
+        "description": "拍摄、发布、评审与内建的同一张图。"
+      },
+      {
+        "title": "素材积累",
+        "en": "ARCHIVE",
+        "href": "materials/index.html",
+        "description": "按年份、按类型回看青素的表达。"
+      },
+      {
+        "title": "灵感收集",
+        "en": "NOTES",
+        "href": "inspiration.html",
+        "description": "画面、句子、颜色与被重新连接的可能。"
+      },
+      {
+        "title": "品牌年鉴",
+        "en": "BRAND",
+        "href": "brand.html",
+        "description": "每一年，我们如何重新介绍青素。"
       }
     ]
   }
